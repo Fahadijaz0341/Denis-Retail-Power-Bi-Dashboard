@@ -72,7 +72,6 @@ A practice dataset for a fictional retail company, **Denis**: 54,530 sales trans
 | `SalesRep.xlsx` | 7 | Sales rep names |
 | `Geography.xlsx` | 7 | Country and town |
 
-**Source:** [yogeshkasar778/Denis-Retail_sales_report_and_dashboard](https://github.com/yogeshkasar778/Denis-Retail_sales_report_and_dashboard) on GitHub (see [Credits](#credits)).
 
 ## How to open it
 
@@ -140,6 +139,4 @@ The full analysis, limitations and future work are in the [project report](Repor
 
 Microsoft Power BI Desktop · Power Query (M) · DAX · Excel
 
-## Credits
 
-The dataset, the business requirements document and the base dashboard file come from **Yogesh Kasar's** public repository [Denis-Retail_sales_report_and_dashboard](https://github.com/yogeshkasar778/Denis-Retail_sales_report_and_dashboard). This project uses them for coursework and adds the project report, the data analysis and this documentation.
